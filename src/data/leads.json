@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "John Silva",
+    "company": "Tech Solutions Ltd",
+    "email": "john.silva@techsolutions.com",
+    "source": "Website",
+    "score": 85,
+    "status": "new"
+  },
+  {
+    "id": 2,
+    "name": "Maria Santos",
+    "company": "Digital Innovation",
+    "email": "maria.santos@digitalinnovation.com",
+    "source": "LinkedIn",
+    "score": 92,
+    "status": "contacted"
+  },
+  {
+    "id": 3,
+    "name": "Peter Oliveira",
+    "company": "StartUp Global",
+    "email": "peter@startupglobal.com",
+    "source": "Referral",
+    "score": 78,
+    "status": "qualified"
+  },
+  {
+    "id": 4,
+    "name": "Anna Costa",
+    "company": "Business Consulting",
+    "email": "anna.costa@businessconsulting.com",
+    "source": "Google Ads",
+    "score": 95,
+    "status": "new"
+  },
+  {
+    "id": 5,
+    "name": "Carlos Ferreira",
+    "company": "Industrial Automation",
+    "email": "carlos@industrialautomation.com",
+    "source": "Trade Show",
+    "score": 67,
+    "status": "contacted"
+  },
+  {
+    "id": 6,
+    "name": "Lucy Rodriguez",
+    "company": "E-commerce Plus",
+    "email": "lucy@ecommerceplus.com",
+    "source": "Website",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": 7,
+    "name": "Robert Lima",
+    "company": "Modern Logistics",
+    "email": "robert@modernlogistics.com",
+    "source": "Cold Call",
+    "score": 73,
+    "status": "new"
+  },
+  {
+    "id": 8,
+    "name": "Fernanda Alves",
+    "company": "Digital Marketing Pro",
+    "email": "fernanda@digitalmarketingpro.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "contacted"
+  },
+  {
+    "id": 9,
+    "name": "Richard Souza",
+    "company": "Innovative Fintech",
+    "email": "richard@innovativefintech.com",
+    "source": "Referral",
+    "score": 96,
+    "status": "qualified"
+  },
+  {
+    "id": 10,
+    "name": "Julia Mendes",
+    "company": "Digital Health",
+    "email": "julia@digitalhealth.com",
+    "source": "Website",
+    "score": 82,
+    "status": "new"
+  },
+  {
+    "id": 11,
+    "name": "Mark Pereira",
+    "company": "Online Education",
+    "email": "mark@onlineeducation.com",
+    "source": "Google Ads",
+    "score": 75,
+    "status": "contacted"
+  },
+  {
+    "id": 12,
+    "name": "Camila Barbosa",
+    "company": "Sustainability Corp",
+    "email": "camila@sustainabilitycorp.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "qualified"
+  },
+  {
+    "id": 13,
+    "name": "Andrew Martins",
+    "company": "Blockchain Solutions",
+    "email": "andrew@blockchainsolutions.com",
+    "source": "LinkedIn",
+    "score": 94,
+    "status": "new"
+  },
+  {
+    "id": 14,
+    "name": "Patricia Gomes",
+    "company": "AI Research Lab",
+    "email": "patricia@airesearchlab.com",
+    "source": "Referral",
+    "score": 98,
+    "status": "contacted"
+  },
+  {
+    "id": 15,
+    "name": "Thomas Nascimento",
+    "company": "Cloud Computing Inc",
+    "email": "thomas@cloudcomputinginc.com",
+    "source": "Website",
+    "score": 86,
+    "status": "qualified"
+  }
+]
